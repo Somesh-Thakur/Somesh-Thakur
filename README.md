@@ -11,10 +11,14 @@ I make games for people to play together and build the tools I want on my own PC
 ### Propline
 A Unity RC simulator for FPV drones, cars, and planes. I modelled motor response, prop wash, battery voltage sag, and how tyre grip changes with the surface.
 
+<a href="https://propline.someshthakur.tech/"><img src="https://someshthakur.tech/work/propline-drone.webp" width="500" alt="Propline gameplay showing an FPV drone above a mountain valley"></a>
+
 [Download for Windows](https://propline.someshthakur.tech/)
 
 ### Blood Oath
 A browser fighting game for game night where everyone’s phone becomes a controller. I built rollback netcode over WebRTC so online matches can keep moving while inputs are in flight.
+
+<a href="https://mark60a2.itch.io/blood-oath"><img src="https://someshthakur.tech/games/blood-oath-1.jpg" width="500" alt="A gameplay screenshot from Blood Oath"></a>
 
 [Play on itch.io](https://mark60a2.itch.io/blood-oath) · [How I built it](https://someshthakur.tech/work/blood-oath/)
 
